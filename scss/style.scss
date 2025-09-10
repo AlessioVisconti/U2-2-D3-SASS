@@ -1,0 +1,17 @@
+@import "./partials/variabili";
+@import "./partials/reset";
+@import "./partials/bottoni";
+@import "./partials/colori";
+@import "./partials/font";
+@import "./partials/mixins";
+@import "./partials/spaziature";
+@import "./partials/animazioni";
+html,
+body {
+  width: 100%;
+  min-width: 100vw; /* forza a occupare tutta la viewport */
+  height: 100vh; /* se vuoi anche tutta l’altezza */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
